@@ -24,6 +24,8 @@ This is the original Super Mario Bros. running on the NES It emulator.
 
 <img width="861" height="723" alt="SMB1 Running Nicely." src="https://github.com/user-attachments/assets/5d2d2ade-f179-4511-aaea-169a9492dc7c" />
 
+---
+
 # Note
 
 Currently, NES It is only supported on Windows and Linux .AppImage.
