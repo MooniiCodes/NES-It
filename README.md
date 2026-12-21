@@ -14,7 +14,7 @@ This emulator is accurate to the original NES, minimal, full of features, really
 
 This is "AccuracyCoin" by @100thCoin running on the emulator with 100% accuracy.
 
-![Accuracy Image](assets/image.png]
+<img width="861" height="723" alt="image" src="https://github.com/user-attachments/assets/0b696f06-f99f-407d-9eb3-57331d34a387" />
 
 ---
 
