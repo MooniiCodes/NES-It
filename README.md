@@ -29,6 +29,7 @@ This is the original Super Mario Bros. running on the NES It emulator.
 # Note
 
 Currently, NES It is only supported on Windows and Linux .AppImage.
+Also, NES It isn't published because it is a very big WIP.
 
 ---
 
